@@ -1,0 +1,270 @@
+:root{
+  --paper:#f9f4ea;
+  --ink:#111;
+  --ring:#f9a33d;
+  --tab1:#f6a63f;
+  --tab2:#7ac043;
+  --tab3:#2f3c62;
+  --tab4:#ff6a5c;
+  --tab5:#e690b8;
+}
+
+html,body{
+  height:80%;
+}
+body{
+  margin:0;
+  font-family:'Noto Sans Thai', system-ui, sans-serif;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(0,0,0,.06), transparent 35%),
+    radial-gradient(circle at 60% 0%, rgba(0,0,0,.05), transparent 30%),
+    radial-gradient(circle at 0% 10%, rgba(0,0,0,.05), transparent 35%),
+    linear-gradient(180deg, #faf7f2, #ece6df 80%, #efeae3);
+  background-blend-mode:multiply;
+}
+
+.wrap{
+  max-width:1120px;
+  margin:50px auto;
+  padding:0 16px;
+  position:relative;
+  min-height:560px;
+}
+
+.tabs{position:absolute; right:0; top:50%; transform:translateY(-50%);} 
+.tab{width:82px; height:92px; border-radius:8px 0 0 8px; margin:18px 0;}
+.tab:nth-child(1){background:var(--tab1);} 
+.tab:nth-child(2){background:var(--tab2);} 
+.tab:nth-child(3){background:var(--tab3);} 
+.tab:nth-child(4){background:var(--tab4);} 
+.tab:nth-child(5){background:var(--tab5);} 
+
+.notebook{
+  background:var(--paper);
+  border:6px solid #1c1c1c;
+  border-radius:28px;
+  padding:80px 120px;
+  box-shadow:0 10px 24px rgba(0,0,0,.15);
+  position:relative;
+}
+
+.notebook:after{
+  content:""; position:absolute; inset:14px; border-radius:20px; 
+  box-shadow: inset 0 0 0 2px rgba(0,0,0,.05);
+  pointer-events:none;
+}
+
+.spiral{
+  position:absolute; left:-60px; top:-40px; bottom:-40px; 
+  width:120px; display:flex; flex-direction:column; justify-content:space-evenly; 
+  align-items:center;
+}
+.ring{
+  width:120px; height:36px; background:var(--ring);
+  border-radius:24px; position:relative; box-shadow:0 2px 0 rgba(0,0,0,.18);
+}
+.ring:before{
+  content:""; position:absolute; left:-24px; top:50%; transform:translateY(-50%);
+  width:72px; height:72px; border-radius:50%; background:var(--ring); 
+  box-shadow: inset 0 0 0 10px #f3a23b, 0 6px 0 rgba(0,0,0,.15);
+}
+
+.title{
+  text-align:center; color:var(--ink);
+  font-weight:900; line-height:1.15; letter-spacing:.5px;
+  font-size:clamp(28px, 3.6vw, 62px);
+  margin:30px 0 22px;
+}
+.subtitle{ text-align:center; font-size:clamp(16px, 1.6vw, 28px); margin-top:8px; }
+
+.quote-dot{
+  text-align:center; font-size:58px; font-weight:700; margin-bottom:-10px;
+}
+
+@media (max-width: 900px){
+  .wrap{margin:24px auto;}
+  .notebook{padding:70px 64px;}
+  .spiral{left:-44px;}
+  .ring{width:90px; height:30px;}
+  .ring:before{left:-18px; width:60px; height:60px;}
+  .tabs{right:-10px;}
+  .tab{width:64px; height:78px; margin:14px 0;}
+}
+body {
+  margin: 0;
+  font-family: 'Noto Sans Thai', sans-serif;
+  background: url('bg.jpg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  min-height: 10vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+.logo {
+  font-family: 'Sriracha', cursive;
+  font-size: 2rem;
+}
+
+.search {
+  font-size: 1.5rem;
+}
+
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 3rem;
+  font-weight: bold;
+  color: orange;
+  font-family: 'Sriracha', cursive;
+}
+
+.menu {
+  display: flex;
+  justify-content: space-around;
+  padding: 20px 0;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #fff;
+  padding: 8px 0;
+  border-top: 1px solid #ddd;
+}
+
+.bottom-nav img {
+  width: 24px;
+  height: 24px;
+}
+
+.pink-circle {
+  width: 24px;
+  height: 24px;
+  background: pink;
+  border-radius: 50%;
+}
+
+.mail-icon {
+  position: relative;
+}
+
+.mail-icon .badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  background: red;
+  color: white;
+  font-size: 0.7rem;
+  padding: 2px 4px;
+  border-radius: 50%;
+}
+body {
+  margin: 0;
+  font-family: 'Noto Sans Thai', sans-serif;
+  background: url('bg.jpg') center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  min-height: 0vh;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.menu-dots {
+  font-size: 1.5rem;
+  letter-spacing: 4px;
+}
+
+main {
+  text-align: center;
+  flex: 1;
+}
+
+.profile-pic img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.username {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.stats-follow {
+  margin: 8px 0;
+  font-size: 0.9rem;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 20px;
+  font-size: 0.9rem;
+}
+
+.stats div {
+  text-align: center;
+}
+
+.stats strong {
+  display: block;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background: #fff;
+  padding: 8px 0;
+  border-top: 1px solid #ddd;
+}
+
+.bottom-nav img {
+  width: 24px;
+  height: 24px;
+}
+
+.pink-circle {
+  width: 24px;
+  height: 24px;
+  background: pink;
+  border-radius: 50%;
+}
